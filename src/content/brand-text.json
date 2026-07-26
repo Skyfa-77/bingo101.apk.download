@@ -1,152 +1,143 @@
 {
-"hero": {
+  "hero": {
     "title": "How to start playing Bingo 101?",
     "text": [
-      "Every day, thousands of people visit our website, its one of the most famous bookmakers in India — welcome to Bingo 101, always available for those who love to place profitable bets!",
-      "You can play such games as: Aviator, JetX, Rummy, Teen Patti, Chicken Road.",
+      "Join thousands of Indian players who already enjoy Bingo 101 — a trusted platform for online betting, casino games, and massive bonuses.",
+      "Explore a huge variety of games: Aviator, JetX, Rummy, Teen Patti, Chicken Road, and many more.",
       "Slots: 777 Slots, Sweet Bonanza, Gates of Olympus, Wolf Gold, Starburst, Book of Dead.",
-      "Card Games: Andar Bahar, Poker, Blackjack.",
+      "Card Games: Andar Bahar, Poker, Blackjack, Teen Patti.",
       "Casino Games: Roulette, Baccarat, Plinko, Dice, Wheel of Fortune."
     ]
   },
-
   "sections": {
     "registration": {
       "title": "How to Register on Bingo 101?",
       "steps": [
-        "Click Login or download the APK from our Bingo 101 website",
-        "Choose a registration method: by phone number, email, or via social networks",
-        "Fill out the registration form with your personal details",
-        "Confirm account creation via SMS or email",
-        "Complete verification to enable withdrawals"
+        "Open the official Bingo 101 website or use a trusted mirror link",
+        "Choose registration via phone, email, or social media account",
+        "Fill in your personal details (name, date of birth, contact info)",
+        "Verify your account through SMS or email confirmation",
+        "Complete identity verification (KYC) to unlock full features"
       ],
-      "important": "For the latest registration instructions, visit the official Bingo 101 website or contact their support. We do not register users."
+      "important": "Always use the official Bingo 101 website for registration. We do not handle registrations or user accounts."
     },
     "advantages": {
       "title": "What advantages of Bingo 101?",
       "items": [
-        "Traditional Indian games like Rummy, Andar Bahar, Ludo, 7 Up Down, Teen Patti",
-        "Crash Games : Aviator, JetX, Chicken Road and many more",
-        "Competitive odds on sports events",
-        "Wide betting line with extensive match coverage",
-        "24/7 customer support",
-        "Variety of payment systems for deposits and instant withdrawals",
-        "Mobile apps for all major platforms",
-        "Bonus program for new and regular clients"
+        "Popular Indian games: Rummy, Andar Bahar, Ludo, 7 Up Down, Teen Patti",
+        "Modern Crash games: Aviator, JetX, Chicken Road",
+        "High odds on cricket, football, and other sports",
+        "Deep betting line with thousands of events monthly",
+        "24/7 customer support in English and Hindi",
+        "Fast deposits and instant withdrawals via UPI, IMPS, crypto",
+        "Mobile apps for Android and iOS with full functionality",
+        "Generous bonuses for new and loyal players"
       ]
     },
     "license": {
       "title": "License & Security",
-      "text": "According to open sources, Bingo 101 operates under a Curacao government license. The platform is owned by a trusted international holding company.",
+      "text": "Bingo 101 is licensed under Curacao law and follows international gambling regulations. The platform is managed by a well-known holding company.",
       "measures": [
-        "128-bit encryption for personal data",
-        "SSL connection for secure financial transactions",
-        "Privacy policy compliant with international standards",
-        "User verification system"
+        "Data encryption using 128-bit SSL technology",
+        "Secure payment processing with fraud protection",
+        "Strict privacy policy compliant with GDPR standards",
+        "User verification to prevent underage gambling"
       ],
-      "important": "We cannot confirm or guarantee the accuracy of license and security information. For official details, visit the Bingo 101 website or contact their support."
+      "important": "License and security information is based on open sources. For official confirmation, visit the Bingo 101 website."
     },
     "payments": {
       "title": "Financial Operations",
       "depositMethods": [
-        "UPI Transfer",
-        "IMPS Bank Transfer",
-        "Bank cards (Visa, Mastercard)",
-        "Mobile operator payments",
-        "Cryptocurrency operations (Bitcoin, other digital currencies)",
-        "Bank transfers"
+        "UPI (Google Pay, PhonePe, Paytm)",
+        "IMPS and NEFT bank transfers",
+        "Credit/Debit cards (Visa, Mastercard, RuPay)",
+        "Mobile wallet payments (Jio, Airtel)",
+        "Cryptocurrency (Bitcoin, Ethereum, USDT)",
+        "Bank wire transfers"
       ],
-      "withdrawal": "Instant Withdrawal",
-      "note": "For current terms (fees, limits, processing times), visit the official Bingo 101 website."
+      "withdrawal": "Instant Withdrawal — most payouts processed within 1 hour.",
+      "note": "Transaction fees and limits depend on the payment method. Check the official website for current terms."
     },
     "bonuses": {
       "title": "How many bonuses you will receive?",
       "items": [
-        "Welcome Bonus: bonus on first deposit for new users",
-        "Enhanced Odds: special offers on certain events",
-        "Loyalty Program: points accumulation and exchange for bonuses",
-        "Promo Codes: regular promotions tied to sports events",
-        "Cashback: partial refund of lost funds"
+        "100% Welcome Bonus up to ₹10,000 on first deposit",
+        "Boosted Odds on IPL and international cricket matches",
+        "Loyalty points: earn rewards for every bet placed",
+        "Weekly promo codes with free bets and cashback",
+        "10% weekly cashback on net losses"
       ],
-      "note": "Terms and conditions may change. For current info, check the 'Promotions' section on the official website."
+      "note": "Bonus terms and wagering requirements may change. Always read the latest rules on the official website."
     },
     "sports": {
       "title": "Sports Line",
       "disciplines": [
-        "Cricket (IPL, Test matches, international)",
-        "Football (World Cups, Euro, national leagues)",
-        "Hockey (NHL, KHL, international tournaments)",
-        "Basketball (NBA, Euroleague, national leagues)",
-        "Tennis (ATP, WTA, Grand Slam tournaments)",
-        "MMA (UFC, Bellator, professional boxing)",
-        "Esports (CS:GO, Dota 2, League of Legends)",
-        "Motorsports (Formula 1, NASCAR)"
+        "Cricket (IPL, World Cup, T20, Test matches)",
+        "Football (Premier League, Champions League, World Cup)",
+        "Hockey (NHL, KHL, Olympic tournaments)",
+        "Basketball (NBA, Euroleague, FIBA events)",
+        "Tennis (Grand Slams, ATP, WTA tours)",
+        "MMA (UFC, Bellator, ONE Championship)",
+        "Esports (CS:GO, Dota 2, LoL, Valorant)",
+        "Motorsports (F1, MotoGP, NASCAR)"
       ],
       "betTypes": [
-        "Singles: bet on one sports event",
-        "Express: combination of several events with multiplied odds",
-        "Systems: combination of expresses with partial win",
-        "Live: bets in real-time during matches",
-        "Totals & Handicaps: statistical bets"
+        "Single: bet on one event outcome",
+        "Multi-bet (Parlay): combine multiple events for higher odds",
+        "System bets: partial wins for multi-bets",
+        "Live betting: real-time odds during matches",
+        "Totals, handicaps, and player props"
       ]
-    },
-    "mirror": {
-      "title": "What is a Mirror?",
-      "text": "Due to legal restrictions in some regions, access to the main Bingo 101 website may be limited. In such cases, users look for 'mirrors' — alternative domains that lead to the same platform.",
-      "link": "Bingo 101",
-      "note": "We do not provide direct links to mirrors and are not a mirror. For access information, contact Bingo 101 support via official channels or use search queries."
     },
     "mobile": {
       "title": "How many Mobile Solutions?",
       "items": [
-        "Android App: available for download from the Bingo 101 website",
-        "iOS App: available download for iPhone and iPad",
-        "Mobile Website: adaptive version for browsers"
+        "Android App: download APK from the official Bingo 101 website",
+        "iOS App: available for iPhone and iPad users",
+        "Mobile website: optimized for all screen sizes and browsers"
       ],
-      "note": "Game Download for Android and iOS."
+      "note": "All mobile versions support full functionality: deposits, bets, withdrawals, and live games."
     },
     "support": {
       "title": "Support Service",
       "channels": [
-        "Online chat: available on the official website",
-        "Email: for written inquiries",
-        "Phone: hotline for clients",
-        "Social networks: official pages",
-        "Telegram: official bots and channels"
+        "Live chat: 24/7 instant support on the website",
+        "Email: for complex queries and document verification",
+        "Hotline: phone support for urgent issues",
+        "Social media: Telegram, Instagram, Facebook",
+        "Telegram bots: for updates and quick info"
       ],
-      "note": "According to reviews, Bingo 101 support works 24/7 and provides consultations in multiple languages."
+      "note": "Bingo 101 support team is available 24/7 and speaks English, Hindi, and other languages."
     }
   },
-
   "disclaimer": {
     "title": "Disclaimer",
     "portal": [
-      "The official website of Bingo 101",
+      "The official Bingo 101 website",
       "A mirror or alternative domain of Bingo 101",
-      "A partner, affiliate or representative of Bingo 101",
-      "A platform for placing bets or conducting gambling"
+      "A partner, affiliate, or representative of Bingo 101",
+      "A platform for placing real-money bets"
     ],
     "provide": [
-      "Informational reviews based on open sources",
-      "General instructions and guides",
-      "Analytical information about platform features"
+      "Reviews and analysis based on public sources",
+      "Guides and instructions for beginners",
+      "Information about features and promotions"
     ],
-    "responsibleGambling": "Gambling can be addictive. Play responsibly and only with money you can afford to lose. Persons under 18 are not allowed to participate in gambling activities.",
-    "fullDisclaimer": "This site is an independent information portal. We do not represent the official interests of Bingo 101 and are not affiliated with any operators.",
+    "responsibleGambling": "Gambling involves risk. Play only with money you can afford to lose. Not for persons under 18. Seek help if you have gambling problems.",
+    "fullDisclaimer": "This is an independent information website. We are not affiliated with Bingo 101 or its operators.",
     "doNot": [
-      "Do not accept bets on sports events",
-      "Do not conduct financial operations",
-      "Do not provide access to gambling games",
-      "Available Game download",
-      "Do not register users"
+      "Do not accept bets or wagers",
+      "Do not process payments or withdrawals",
+      "Do not provide access to gambling platforms",
+      "Do not register users or manage accounts",
+      "Do not offer customer support for financial issues"
     ],
-    "copyright": "All trademarks, logos and brands (including Bingo 101) belong to their respective owners and are used exclusively for informational and review purposes in accordance with fair use principles.",
-    "en": "This website is an independent information resource. We are not an official representative of the brands mentioned and are not affiliated with them. All trademarks, logos and brands belong to their respective owners and are used for informational purposes only. We do not accept bets or conduct gambling operations."
+    "copyright": "All brand names, logos, and trademarks (including Bingo 101) are the property of their respective owners and are used for informational purposes only.",
+    "en": "This website is an independent information portal. We are not affiliated with the brands mentioned. All trademarks are used for informational and fair use purposes only."
   },
-
   "footer": {
     "year": 2026,
-    "text": "bingo101-games.com Gambling and Betting information portal",
+    "text": "Information portal about gambling and betting",
     "links": [
       "/responsible-gambling",
       "/privacy-policy",

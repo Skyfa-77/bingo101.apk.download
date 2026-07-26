@@ -48,6 +48,11 @@ export const brand = {
       appleTouch: "/icons/icon-192.png",
     },
   },
+  
+  "images": {
+  "main": "/images/main.webp",
+  "mainAlt": "Bingo 101 APK Download"
+  }
 };
 
 export default brand;

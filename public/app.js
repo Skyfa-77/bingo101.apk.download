@@ -4,7 +4,7 @@ const BRAND_NAME = 'Bingo 101';
 const BONUS_1 = '₹100% Welcome Bonus';
 const BONUS_2 = '250 FREE BETS';
 const BONUS_SUB = 'High income through bonuses and promotions';
-const LOGO_PATH = '/images/logo.webp';
+const LOGO_PATH = '/images/lg_main.webp';
 
 // ===== APPLY CONFIGURATION =====
 document.addEventListener('DOMContentLoaded', function() {
