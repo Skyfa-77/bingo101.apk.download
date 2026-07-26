@@ -3,28 +3,28 @@
 export const brand = {
   brand: {
     name: "Bingo 101",
-    slug: "bingo101",
-    logo: "/images/logo.webp",
+    slug: "bingo101.apk.download",
+    logo: "/images/lg_main.webp",
     favicon: "/favicon.ico",
   },
 
   seo: {
-    title: "Bingo 101 — Game Download and Get up to ₹100 Welcome Bonus",
-    description: "Bingo 101 Welcomes you! Play Slots, Rummy, Teen Patti, Aviator, Jetx and many more. Start winning money, earn rewards, and instant withdraw cash today!",
+    title: "Bingo 101 — Apk Download | Get ₹100 Bonus Now!",
+    description: "Real Cash Game. Play Aviator, Jetx, Slots, Rummy, Ludo, earn money and enjoy. Claim from ₹100 to ₹49000 NoW!",
     canonical: "https://bingo101-games.com",
-    ogImage: "/images/gr4.webp",
+    ogImage: "/images/main.webp",
   },
 
   appInfo: {
-    rating: "4.8",
-    size: "3.4 MB",
-    votes: "193K",
+    rating: "5",
+    size: "4.2 MB",
+    votes: "207K",
     bonus: "₹100",
   },
 
   bonuses: {
     welcome: "₹100 Welcome Bonus",
-    freeBets: "250 FREE BETS",
+    freeBets: "Get 250 FREE BETS",
     subtitle: "High income through bonuses and promotions",
   },
 
