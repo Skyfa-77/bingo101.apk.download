@@ -6,6 +6,7 @@ export const brand = {
     slug: "bingo101.apk.download",
     logo: "/images/lg_main.webp",
     favicon: "/favicon.ico",
+    country: "IN",
   },
 
   seo: {

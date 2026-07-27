@@ -8,6 +8,10 @@ export const SITE = {
   themeColor: '#44b357',
   backgroundColor: '#ffffff',
   display: 'standalone',
+  image: '/images/main.webp',        // ← ДОБАВЬ
+  imageAlt: 'Bingo 101 APK Download', // ← ДОБАВЬ (опционально)
+  logo: '/images/logo.webp',        // ← ДОБАВИЛИ
+  logoType: 'image/webp',           // ← ДОБАВИЛИ (или image/png)
 };
 
 export const PAGES = [

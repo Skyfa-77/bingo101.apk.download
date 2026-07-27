@@ -9,6 +9,8 @@ import AppInfo from '../components/AppInfo.astro';
 import BrandBox from '../components/BrandBox.astro';
 import DownloadButton from '../components/DownloadButton.astro';
 
+import { SITE } from '../config/site.config';
+
 import brand from '../config/brand.js';
 import content from '../content/brand-text.json';
 
@@ -18,7 +20,7 @@ const data = {
 };
 ---
 
-<BaseLayout seo={data.seo} themeColor={data.pwa.themeColor}>
+<BaseLayout themeColor={data.pwa.themeColor}>
 
     <Header 
         affiliateLink={data.affiliate.link}
@@ -56,9 +58,10 @@ const data = {
     <!-- ===== IMAGE PLACEHOLDER ===== -->
     <div class="img-placeholder">
         <a href={data.affiliate.link} target={data.affiliate.target}>
-            <img src={data.images.main} alt={data.images.mainAlt} />
+            <img src={SITE.image} alt={SITE.imageAlt} />
         </a>
-        <span class="label">Illustration for informational purposes only</span>
+        
+        <span class="label">{data.images.label}</span>
     </div>
 
     <!-- ===== КНОПКА ===== -->
@@ -93,7 +96,7 @@ const data = {
     <!-- ===== SECTION 3: LICENSE ===== -->
     <h2>{data.sections.license.title}</h2>
     <p>{data.sections.license.text}</p>
-    <p>Security measures mentioned on various review sites include:</p>
+    <p>{data.sections.license.intro}</p>
     <ul>
         {data.sections.license.measures.map(measure => (
             <li><strong>{measure}</strong></li>
@@ -124,7 +127,7 @@ const data = {
 
     <!-- ===== SECTION 5: BONUSES ===== -->
     <h2>{data.sections.bonuses.title}</h2>
-    <p>Based on open sources, Bingo 101 offers various types of bonuses and promotions:</p>
+    <p>{data.sections.bonuses.intro}</p>
     <ul>
         {data.sections.bonuses.items.map(item => (
             <li><strong>{item}</strong></li>
@@ -214,7 +217,7 @@ const data = {
 
     <!-- ===== FOOTER ===== -->
     <footer class="site-footer">
-        <p>© {data.footer.year} - {data.footer.text}. All rights reserved.</p>
+        <p>© {data.footer.year} - {SITE.name} - {data.footer.text}. All rights reserved.</p>
         <div class="footer-links">
             {data.footer.links.map(link => (
                 <a href={link}>{

@@ -9,6 +9,9 @@
       "Casino Games: Roulette, Baccarat, Plinko, Dice, Wheel of Fortune."
     ]
   },
+  "images": {
+  "label": "Illustration for informational purposes only"
+    },
   "sections": {
     "registration": {
       "title": "How to Register on Bingo 101?",
@@ -34,17 +37,18 @@
         "Generous bonuses for new and loyal players"
       ]
     },
-    "license": {
-      "title": "License & Security",
-      "text": "Bingo 101 is licensed under Curacao law and follows international gambling regulations. The platform is managed by a well-known holding company.",
-      "measures": [
-        "Data encryption using 128-bit SSL technology",
-        "Secure payment processing with fraud protection",
-        "Strict privacy policy compliant with GDPR standards",
-        "User verification to prevent underage gambling"
-      ],
-      "important": "License and security information is based on open sources. For official confirmation, visit the Bingo 101 website."
-    },
+"license": {
+  "title": "License & Security",
+  "intro": "Security measures mentioned on various review sites include:",
+  "text": "Bingo 101 is licensed under Curacao law and follows international gambling regulations. The platform is managed by a well-known holding company.",
+  "measures": [
+    "Data encryption using 128-bit SSL technology",
+    "Secure payment processing with fraud protection",
+    "Strict privacy policy compliant with GDPR standards",
+    "User verification to prevent underage gambling"
+  ],
+  "important": "License and security information is based on open sources. For official confirmation, visit the Bingo 101 website."
+},
     "payments": {
       "title": "Financial Operations",
       "depositMethods": [
@@ -60,8 +64,9 @@
     },
     "bonuses": {
       "title": "How many bonuses you will receive?",
+      "intro": "Based on open sources, Bingo 101 offers various types of bonuses and promotions:",
       "items": [
-        "100% Welcome Bonus up to ₹10,000 on first deposit",
+        "100% Welcome Bonus up to ₹100 on first deposit",
         "Boosted Odds on IPL and international cricket matches",
         "Loyalty points: earn rewards for every bet placed",
         "Weekly promo codes with free bets and cashback",
