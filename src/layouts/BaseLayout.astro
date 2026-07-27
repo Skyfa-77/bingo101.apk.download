@@ -1,7 +1,6 @@
 ---
 // src/layouts/BaseLayout.astro
 import SEOHead from '../components/SEOHead.astro';
-import { mainSchema } from '../schemas';   // ← НОВЫЙ ИМПОРТ
 
 export interface Props {
     title?: string;
@@ -10,7 +9,6 @@ export interface Props {
     ogImage?: string;
     themeColor?: string;
     noindex?: boolean;
-    schema?: any;
 }
 
 const { 
@@ -20,9 +18,9 @@ const {
     ogImage,
     themeColor,
     noindex,
-    schema = mainSchema,   // ← ТЕПЕРЬ ДЕФОЛТ БЕРЁТСЯ ИЗ ФАЙЛА
 } = Astro.props;
 ---
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -37,7 +35,6 @@ const {
         canonical={canonical}
         ogImage={ogImage}
         noindex={noindex}
-        schema={schema}
     />
 
     <!-- ===== PWA ===== -->

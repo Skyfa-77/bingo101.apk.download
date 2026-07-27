@@ -1,13 +1,17 @@
 ---
 // src/components/SEOHead.astro
 
+import brand from '../config/brand.js';
+import { SITE } from '../config/site.config';
+
+import { Schema } from 'astro-seo-schema';
+
 export interface Props {
     title?: string;
     description?: string;
     canonical?: string;
     ogImage?: string;
     noindex?: boolean;
-    schema?: any;
 }
 
 const {
@@ -16,8 +20,9 @@ const {
     canonical = Astro.url.pathname,
     ogImage = "/images/gr4.webp",
     noindex = false,
-    schema,
 } = Astro.props;
+
+
 
 const siteTitle = "Bingo 101 — Game Download and Get up to ₹100 Welcome Bonus";
 const siteDescription = "Bingo 101 Welcomes you! Play Slots, Rummy, Teen Patti, Aviator, Jetx and many more. Start winning money, earn rewards, and instant withdraw cash today!";
@@ -50,5 +55,167 @@ const siteUrl = "https://bingo101-games.com";
 <!-- TWITTER -->
 <meta name="twitter:card" content="summary_large_image" />
 
-<!-- SCHEMA (если передан) -->
-{schema && <script type="application/ld+json" set:html>{JSON.stringify(schema)}</script>}
+<!-- SCHEMA (работает) -->
+<!-- SCHEMA: Organization -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: brand.brand.name,
+    url: SITE.url,
+    logo: `${SITE.url}${brand.brand.logo}`,
+    description: brand.seo.description,
+  }}
+/>
+
+<!-- SCHEMA: LocalBusiness -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    name: brand.brand.name,
+    description: brand.seo.description,
+    address: {
+      '@type': 'PostalAddress',
+      addressCountry: brand.brand.country,
+    },
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: brand.appInfo.rating,
+      reviewCount: brand.appInfo.votes,
+    },
+    url: SITE.url,
+    image: `${SITE.url}${brand.brand.logo}`,
+  }}
+/>
+
+<!-- SCHEMA: Casino -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'Casino',
+    name: brand.brand.name,
+    url: SITE.url,
+    description: brand.seo.description,
+    image: `${SITE.url}${brand.brand.logo}`,
+    parentOrganization: {
+      '@type': 'Organization',
+      name: brand.brand.name,
+    },
+  }}
+/>
+
+<!-- SCHEMA: Article -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: brand.seo.title || siteTitle,
+    description: brand.seo.description || siteDescription,
+    image: `${SITE.url}${brand.brand.logo}`,
+    author: {
+      '@type': 'Organization',
+      name: brand.brand.name,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: brand.brand.name,
+      logo: `${SITE.url}${brand.brand.logo}`,
+    },
+    datePublished: new Date().toISOString().split('T')[0],
+    dateModified: new Date().toISOString().split('T')[0],
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': canonical.startsWith('http') ? canonical : `${SITE.url}${canonical}`,
+    },
+  }}
+/>
+
+<!-- SCHEMA: Event -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'Event',
+    name: `${brand.brand.name} Promotions`,
+    description: brand.seo.description,
+    startDate: new Date().toISOString().split('T')[0],
+    location: {
+      '@type': 'Place',
+      address: {
+        '@type': 'PostalAddress',
+        addressCountry: brand.brand.country,
+      },
+    },
+    image: `${SITE.url}${brand.brand.logo}`,
+    url: SITE.url,
+  }}
+/>
+
+<!-- SCHEMA: SportEvent -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'SportsEvent',
+    name: 'Cricket Betting',
+    description: `Bet on IPL, Test matches, and international cricket with ${brand.brand.name}.`,
+    startDate: new Date().toISOString().split('T')[0],
+    eventStatus: 'https://schema.org/EventScheduled',
+    organizer: {
+      '@type': 'Organization',
+      name: brand.brand.name,
+    },
+    location: {
+      '@type': 'Place',
+      address: {
+        '@type': 'PostalAddress',
+        addressCountry: brand.brand.country,
+      },
+    },
+    image: `${SITE.url}${brand.brand.logo}`,
+    url: SITE.url,
+  }}
+/>
+
+<!-- SCHEMA: primaryImageOfPage -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    "name": brand.seo.title,
+    "description": brand.seo.description,
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": `${SITE.url}${SITE.image}`,
+      "caption": SITE.imageAlt || brand.seo.title,
+    }
+  }}
+/>
+
+<!-- SCHEMA: VideoGame -->
+<Schema
+  item={{
+    '@context': 'https://schema.org',
+    '@type': 'VideoGame',
+    'name': brand.brand.name,
+    'description': brand.seo.description,
+    'url': SITE.url,
+    'image': {
+      '@type': 'ImageObject',
+      'url': `${SITE.url}${brand.brand.logo}`,
+      'caption': brand.brand.name,
+    },
+    'applicationCategory': 'Game',
+    'operatingSystem': 'Android, iOS',
+    'aggregateRating': {
+      '@type': 'AggregateRating',
+      'ratingValue': brand.appInfo.rating,
+      'reviewCount': brand.appInfo.votes,
+    },
+    'offers': {
+      '@type': 'Offer',
+      'price': '0',
+      'priceCurrency': brand.brand.currency,
+      'availability': 'https://schema.org/InStock',
+    },
+  }}
+/>

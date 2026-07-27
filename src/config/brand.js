@@ -7,6 +7,7 @@ export const brand = {
     logo: "/images/lg_main.webp",
     favicon: "/favicon.ico",
     country: "IN",
+    currency: "INR",
   },
 
   seo: {
