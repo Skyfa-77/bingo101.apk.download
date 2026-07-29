@@ -1,8 +1,8 @@
 // src/config/site.config.ts
 
 export const SITE = {
-  url: 'https://bingo101-777.com',
-  name: 'bingo101-777.com',
+  url: 'https://bingo101in.com',
+  name: 'bingo101',
   shortName: 'Bingo101',
   description: 'Gambling information portal',
   themeColor: '#44b357',

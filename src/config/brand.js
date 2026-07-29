@@ -13,7 +13,7 @@ export const brand = {
   seo: {
     title: "Bingo 101 — Apk Download | Get ₹100 Bonus Now!",
     description: "Real Cash Game. Play Aviator, Jetx, Slots, Rummy, Ludo, earn money and enjoy. Claim from ₹100 to ₹49000 NoW!",
-    canonical: "https://bingo101-games.com",
+    canonical: "https://bingo101in.com",
     ogImage: "/images/main.webp",
   },
 
