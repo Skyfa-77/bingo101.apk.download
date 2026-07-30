@@ -20,7 +20,13 @@ const data = {
 };
 ---
 
-<BaseLayout themeColor={data.pwa.themeColor}>
+<BaseLayout 
+    themeColor={data.pwa.themeColor}
+    title={data.seo.title}
+    description={data.seo.description}
+    canonical={data.seo.canonical}
+    ogImage={data.seo.ogImage}
+>
 
     <Header 
         affiliateLink={data.affiliate.link}
