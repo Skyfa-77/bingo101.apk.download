@@ -1,0 +1,10 @@
+{
+  "main": "dist/_worker.js/index.js",
+  "name": "bingo101apkdownload",
+  "compatibility_date": "2026-07-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist"
+  }
+}
